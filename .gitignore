@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / env / temp
+*.log
+.env
+.env.local
+__pycache__/
+*.pyc
+
+# Development helpers and heavy assets not needed for the public site
+/frames/
+/screenshots/
+/thumbs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+frames_preview.html
+index.backup.html
+extract_frames.py
+find_images.py
+find_recent_images.py
+make_small.py
